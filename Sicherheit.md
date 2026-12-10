@@ -1,5 +1,3 @@
-# Sicherheit
-
 HearthIDEA lässt KI-Agents Code lesen, ändern und ausführen. Das Sicherheitskonzept geht deshalb davon aus, dass **ein Agent sich falsch verhalten kann** – durch Fehler, durch manipulierte Inhalte im Repository (Prompt Injection) oder durch bösartige Plugins – und begrenzt, was er dann anrichten kann.
 
 ## Bedrohungsmodell

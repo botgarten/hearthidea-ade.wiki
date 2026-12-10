@@ -1,5 +1,3 @@
-# HearthIDEA ADE – Wiki
-
 HearthIDEA ADE (*agentic development environment*) ist eine Entwicklungsumgebung für macOS, in der Coding-Agents (Claude Code, Codex, GitHub Copilot CLI, OpenCode, Gemini CLI) neben einer IDE im IntelliJ-Stil arbeiten – jeder Agent, jeder Build und jede Git-Netzwerkoperation in einer eigenen [nono](https://github.com/nolabs-ai/nono)-Sandbox.
 
 Technik: Rust-Kern (Cargo-Workspace mit Fach-Crates), Tauri 2 als App-Hülle, React/TypeScript-Oberfläche.

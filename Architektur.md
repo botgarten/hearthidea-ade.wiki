@@ -1,5 +1,3 @@
-# Architektur
-
 HearthIDEA ADE ist eine Tauri-2-Anwendung: Ein Rust-Prozess enthält die gesamte Logik und startet alle externen Prozesse; die Oberfläche ist eine React/TypeScript-App im WebView (WKWebView), die ausschließlich über Tauri-IPC mit dem Kern spricht.
 
 ```mermaid

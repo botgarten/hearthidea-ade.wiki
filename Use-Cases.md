@@ -1,5 +1,3 @@
-# Use-Cases
-
 Typische Abläufe in HearthIDEA ADE, jeweils mit den beteiligten Tool Windows und dem, was dabei im Hintergrund passiert.
 
 ## Akteure
